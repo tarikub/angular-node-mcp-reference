@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+
+# Build outputs (TypeScript packages, Node API/MCP apps, Angular)
+dist/
+**/dist/
+*.tsbuildinfo
+
+# Angular CLI
+apps/web/.angular/
+.angular/
+
+# Environment & local secrets
+.env
+.env.*
+!.env.example
+
+# Logs & runtime artifacts
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Test & coverage outputs
+coverage/
+.nyc_output/
+test-results/
+playwright-report/
+
+# Editor & IDE (VS Code)
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/mcp.json
+*.code-workspace
+
+# OS-specific files (Windows & macOS)
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+.DS_Store
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+*.bak
+*.swp

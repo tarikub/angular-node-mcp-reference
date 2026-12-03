@@ -1,0 +1,20 @@
+﻿<main style="font-family: Arial; max-width: 700px; margin: 80px auto; padding: 24px;">
+    <h1>Angular + Node.js + TypeBox</h1>
+    <p>Shared contracts between client and server.</p>
+
+    <button (click)="loadHello()" [disabled]="loading()">
+        {{ loading() ? "Loading..." : "Call Backend" }}
+    </button>
+
+    @if (response(); as result) {
+        <section style="margin-top: 24px; padding: 20px; background: #e8f5e9;">
+            <h2>{{ result.message }}</h2>
+            <p>Success: {{ result.success }}</p>
+            <p>Server timestamp: {{ result.timestamp }}</p>
+        </section>
+    }
+
+    @if (error()) {
+        <p style="color: red">{{ error() }}</p>
+    }
+</main>

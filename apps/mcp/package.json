@@ -1,0 +1,21 @@
+{
+  "name": "@hello/mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/stdio.ts",
+    "build": "tsc -p tsconfig.json",
+    "start": "node dist/stdio.js"
+  },
+  "dependencies": {
+    "@hello/contracts": "*",
+    "@modelcontextprotocol/sdk": "^1.32.1",
+    "@modelcontextprotocol/server": "^2.4.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.8.0"
+  }
+}
